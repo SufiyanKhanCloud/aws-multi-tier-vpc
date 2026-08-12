@@ -9,7 +9,7 @@ This guide outlines the step-by-step configuration of the multi-tier VPC environ
 4.  Configure Route Tables to direct public traffic to the IGW and private outbound traffic to the NAT Gateways.
 
 ## 2. Compute (ASG)
-1.  **Launch Template:** Create a template using Ubuntu 26.04 (`t3.micro`), specifying the `Awsec2key` key pair.
+1.  **Launch Template:** Create a template using Ubuntu 26.04 (`t3.micro`), specifying the `your-key.pem` key pair.
 2.  **Security Group:** Define a group allowing `SSH (22)` and `Custom TCP (8000)` for application traffic.
 3.  **ASG Configuration:** 
     - Select the private subnets.
